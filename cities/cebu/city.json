@@ -1,0 +1,80 @@
+{
+  "v": 1,
+  "id": "cebu",
+  "name": "Cebu",
+  "title": "Living Cebu",
+  "region": "Metro Cebu",
+  "description": "A miniature Metro Cebu, from Danao to Carcar, with the real planes, ships, sky and weather over Mactan and the channel.",
+  "tz": "Asia/Manila",
+  "center": { "lat": 10.3157, "lon": 123.8854 },
+  "bounds": { "south": 10.055, "west": 123.57, "north": 10.61, "east": 124.08 },
+  "sea": [10.0, 123.62, 10.75, 124.35],
+  "air": { "lat": 10.31, "lon": 123.98, "nm": 40 },
+  "airport": {
+    "icao": "RPVM",
+    "iata": "CEB",
+    "name": "Mactan–Cebu",
+    "lat": 10.3093,
+    "lon": 123.9797,
+    "groundM": 9,
+    "geoidM": 63,
+    "runways": [
+      ["04L", 10.302517, 123.971672, "22R", 10.318928, 123.988144],
+      ["04R", 10.296953, 123.968788, "22L", 10.318175, 123.990097]
+    ]
+  },
+  "units": "metric",
+  "seasons": "evergreen",
+  "view": {
+    "open": { "x": 2300, "z": 900, "dist": 6200, "az": 315, "tilt": 27 },
+    "openPhone": { "x": 2300, "z": 900, "dist": 8000, "az": 315, "tilt": 30 }
+  },
+  "places": [
+    ["Downtown Cebu", { "x": 2000, "z": 2300, "dist": 3200, "az": 330, "tilt": 36 }],
+    ["Whole metro", { "x": -3800, "z": 2000, "dist": 108000, "az": 313, "tilt": 62 }],
+    ["Santo Niño Basilica", { "x": 1805, "z": 2364, "dist": 1300, "az": 340, "tilt": 38 }],
+    ["Fort San Pedro", { "x": 2239, "z": 2562, "dist": 1300, "az": 320, "tilt": 36 }],
+    ["Port of Cebu", { "x": 2819, "z": 2048, "dist": 3000, "az": 300, "tilt": 30 }],
+    ["Ayala Center", { "x": 2145, "z": -262, "dist": 2200, "az": 330, "tilt": 36 }],
+    ["SM Seaside", { "x": -449, "z": 3749, "dist": 2600, "az": 330, "tilt": 32 }],
+    ["Cebu–Cordova bridge", { "x": 3318, "z": 4579, "dist": 5200, "az": 330, "tilt": 26 }],
+    ["Marcelo Fernan Bridge", { "x": 8962, "z": -1203, "dist": 2800, "az": 240, "tilt": 26 }],
+    ["Mactan–Cebu Airport", { "x": 10329, "z": 708, "dist": 6000, "az": 315, "tilt": 36 }],
+    ["Mandaue", { "x": 6279, "z": -1239, "dist": 4000, "az": 320, "tilt": 36 }],
+    ["Lapu-Lapu", { "x": 6947, "z": 335, "dist": 3600, "az": 20, "tilt": 36 }],
+    ["Olango Island", { "x": 17717, "z": 5476, "dist": 9000, "az": 340, "tilt": 36 }],
+    ["Liloan", { "x": 12417, "z": -9308, "dist": 5000, "az": 320, "tilt": 36 }],
+    ["Danao", { "x": 15524, "z": -22549, "dist": 5000, "az": 290, "tilt": 36 }],
+    ["Talisay", { "x": -4007, "z": 8039, "dist": 5000, "az": 320, "tilt": 36 }],
+    ["Naga", { "x": -13834, "z": 11861, "dist": 5000, "az": 320, "tilt": 36 }],
+    ["Carcar", { "x": -25900, "z": 23200, "dist": 6000, "az": 300, "tilt": 40 }]
+  ],
+  "labels": {
+    "water": [
+      ["Mactan Channel", 5433, 1184, 24],
+      ["Cebu Strait", 3308, 16868, 120],
+      ["Camotes Sea", 19124, -14855, 120],
+      ["Magellan Bay", 14710, -1692, 30],
+      ["Cansaga Bay", 10252, -2865, 24]
+    ]
+  },
+  "text": {
+    "searchHint": "Try “Fort San Pedro”, “Ayala Center”, “Carcar” or a flight number.",
+    "buildingRest": "Footprint: OpenStreetMap and Overture. Height: recorded where known, otherwise estimated from the kind of building",
+    "form": "City form is from open map data. Most building heights are estimated; colors, windows and trees are stylized.",
+    "more": [
+      "Click a plane near Mactan–Cebu and choose Ride along to travel behind it.",
+      "The places panel runs the length of the metro, from Danao in the north to Carcar in the south.",
+      "Jeepneys and buses are not shown live: no public feed of their positions has been found yet."
+    ],
+    "credits": [
+      "Map: © ", ["OpenStreetMap contributors", "https://www.openstreetmap.org/copyright"],
+      " and Overture Maps Foundation. Elevation: Terrain Tiles on AWS. Aircraft: ", ["adsb.fi", "https://adsb.fi/"], " and ",
+      ["adsb.lol", "https://adsb.lol/"], " (ODbL). Ships: Open Waters. Weather: ", ["Open-Meteo", "https://open-meteo.com/"],
+      " (CC BY 4.0). Airport: OurAirports. Earthquakes: USGS. Satellites: CelesTrak. Wildlife: ", ["iNaturalist", "https://www.inaturalist.org/"], ". "
+    ],
+    "standing": "An independent, non-commercial experiment by elbirador. Not affiliated with or endorsed by any local government, the airport or any data provider. Not for navigation, safety or travel decisions."
+  },
+  "repo": "https://github.com/elbirador/living-cebu",
+  "by": { "name": "elbirador", "url": "https://github.com/elbirador" }
+}
